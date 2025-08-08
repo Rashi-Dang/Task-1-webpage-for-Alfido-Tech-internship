@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to right, #5A827E, #84AE92);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.card {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  max-width: 500px;
+  margin: 20px;
+  animation: fadeIn 1s ease-in;
+}
+
+.profile-img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #84AE92;
+  margin-bottom: 15px;
+}
+
+h1 {
+  color: #333;
+  font-size: 2em;
+  margin: 10px 0 5px;
+}
+
+h3 {
+  color: #5A827E;
+  margin-bottom: 20px;
+  font-weight: normal;
+}
+
+.bio {
+  color: #444;
+  font-size: 1em;
+  line-height: 1.6;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media screen and (max-width: 600px) {
+  .card {
+    padding: 20px;
+  }
+
+  .profile-img {
+    width: 120px;
+    height: 120px;
+  }
+
+  h1 {
+    font-size: 1.5em;
+  }
+
+  .bio {
+    font-size: 0.95em;
+  }
+}
